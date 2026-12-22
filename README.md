@@ -1,6 +1,6 @@
 # Serix website concept
 
-A design concept for a refreshed Serix website. This is not the official Serix site. Copy, figures and prices are drafts for review, and the photos are AI-generated stand-ins.
+A design concept for a refreshed Serix website. This is not the official Serix site. Copy, figures and prices are drafts for review. Most product photos are AI-generated stand-ins, and logos belong to their owners. Forms don't send anything.
 
 ## Viewing it
 
